@@ -1,0 +1,35 @@
+{
+  "name": "amigo-virtual-app",
+  "version": "1.0.0",
+  "description": "Aplicación web de amigo virtual con IA, síntesis de voz y animaciones",
+  "main": "index.js",
+  "scripts": {
+    "dev": "concurrently \"cd backend && source venv/bin/activate && python src/main.py\" \"cd frontend && pnpm run dev\"",
+    "build": "cd frontend && pnpm install && pnpm run build",
+    "start": "cd backend && source venv/bin/activate && python src/main.py",
+    "install-deps": "cd backend && pip install -r requirements.txt && cd ../frontend && pnpm install"
+  },
+  "keywords": [
+    "ai",
+    "chatbot",
+    "virtual-friend",
+    "speech-synthesis",
+    "react",
+    "flask",
+    "openai"
+  ],
+  "author": "Manus AI",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/tu-usuario/amigo-virtual-app.git"
+  },
+  "bugs": {
+    "url": "https://github.com/tu-usuario/amigo-virtual-app/issues"
+  },
+  "homepage": "https://github.com/tu-usuario/amigo-virtual-app#readme",
+  "devDependencies": {
+    "concurrently": "^8.2.2"
+  }
+}
+
